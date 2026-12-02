@@ -1,0 +1,48 @@
+{
+  "chainId": 1,
+  "network": "Ethereum mainnet",
+  "probeIntervalMs": 60000,
+  "requestTimeoutMs": 8000,
+  "staleBlockMs": 180000,
+  "historyMaxSamples": 50000,
+  "endpoints": [
+    {
+      "id": "publicnode",
+      "name": "ETH PublicNode",
+      "url": "https://ethereum.publicnode.com",
+      "kind": "rpc"
+    },
+    {
+      "id": "llama",
+      "name": "LlamaRPC",
+      "url": "https://eth.llamarpc.com",
+      "kind": "rpc"
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare ETH",
+      "url": "https://cloudflare-eth.com",
+      "kind": "rpc"
+    },
+    {
+      "id": "ankr",
+      "name": "Ankr",
+      "url": "https://rpc.ankr.com/eth",
+      "kind": "rpc"
+    }
+  ],
+  "explorers": [
+    {
+      "id": "etherscan",
+      "name": "etherscan.io",
+      "url": "https://etherscan.io/",
+      "kind": "http"
+    },
+    {
+      "id": "beaconcha",
+      "name": "beaconcha.in",
+      "url": "https://beaconcha.in/",
+      "kind": "http"
+    }
+  ]
+}
