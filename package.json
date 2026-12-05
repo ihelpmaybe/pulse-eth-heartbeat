@@ -1,15 +1,10 @@
 {
   "name": "pulse-eth-heartbeat",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
-  "description": "Ethereum multi-RPC uptime board — chain alive vs gateway flake",
+  "description": "Redirect stub → Pulse Heartbeats suite (ETH tab)",
   "type": "module",
   "engines": {
     "node": ">=18"
-  },
-  "scripts": {
-    "probe": "node probe.mjs",
-    "start": "node server.mjs",
-    "serve": "node server.mjs"
   }
 }
